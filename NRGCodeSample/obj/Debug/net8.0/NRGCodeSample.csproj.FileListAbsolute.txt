@@ -1,0 +1,14 @@
+C:\Training\NRGCodeSample\NRGCodeSample\bin\Debug\net8.0\NRGCodeSample.exe
+C:\Training\NRGCodeSample\NRGCodeSample\bin\Debug\net8.0\NRGCodeSample.deps.json
+C:\Training\NRGCodeSample\NRGCodeSample\bin\Debug\net8.0\NRGCodeSample.runtimeconfig.json
+C:\Training\NRGCodeSample\NRGCodeSample\bin\Debug\net8.0\NRGCodeSample.dll
+C:\Training\NRGCodeSample\NRGCodeSample\bin\Debug\net8.0\NRGCodeSample.pdb
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.AssemblyInfoInputs.cache
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.AssemblyInfo.cs
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.csproj.CoreCompileInputs.cache
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.dll
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\refint\NRGCodeSample.dll
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.pdb
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\NRGCodeSample.genruntimeconfig.cache
+C:\Training\NRGCodeSample\NRGCodeSample\obj\Debug\net8.0\ref\NRGCodeSample.dll
